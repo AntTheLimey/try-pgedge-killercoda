@@ -27,6 +27,6 @@
     }
   },
   "backend": {
-    "imageid": "ubuntu-2204"
+    "imageid": "ubuntu"
   }
 }

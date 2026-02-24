@@ -6,8 +6,8 @@ Interactive browser-based tutorials for pgEdge distributed PostgreSQL.
 
 | Scenario | Environment | What you'll learn |
 |----------|-------------|-------------------|
-| [**Helm (Kubernetes)**](helm/) | kubernetes-kubeadm-1node-4GB | Deploy pgEdge on K8s: single primary, read replicas, multi-master |
-| [**Control Plane**](control-plane/) | ubuntu-2204 (Docker) | REST API-driven: single node, multi-master, backup & restore |
+| [**Helm (Kubernetes)**](pgedge-helm/) | kubernetes-kubeadm-1node-4GB | Deploy pgEdge on K8s: single primary, read replicas, multi-master |
+| [**Control Plane**](pgedge-control-plane/) | ubuntu (Docker) | REST API-driven: single node, multi-master, backup & restore |
 
 ## How it works
 
